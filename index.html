@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>To-Do List</h1>
+        <div class="profile-container">
+            <div class="profile">
+                <img src="/img/boy.png" class="avatar">
+                <div class="profile-text">
+                    <h3 class="name">Syunjaya Nagara</h3>
+                    <p class="position">FrontEnd Developer</p>
+                </div>
+            </div>
+            <div class="date-time" id="live-clock"></div>       
+        </div>
+
+        <div class="input-section">
+            <textarea id="task-input" placeholder="Enter a new task..." rows="3"></textarea>
+            <input type="date" id="due-date">
+            <select id="priority-select">
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+            <button id="submit-task">Add Task</button>
+        </div>
+
+        <div class="lists-container">
+            <div class="todo-section">
+                <h2>To Do</h2>
+                <button id="delete-all-todo" class="delete-all-btn">Delete All To Do</button>
+                <ul id="todo-list" class="task-list">
+                </ul>
+            </div>
+
+            <div class="done-section">
+                <h2>Done</h2>
+                <button id="delete-all-done" class="delete-all-btn">Delete All Done</button>
+                <ul id="done-list" class="task-list done">
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
